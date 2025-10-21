@@ -1,0 +1,91 @@
+﻿body {
+    font: 14px Arial, Helvetica, sans-serif;
+background: #eee;
+    width: 900px;
+margin: 100px auto;
+color: #ff006e;
+}
+
+a {
+    color: #666;
+    text - decoration: none;
+}
+
+/* Üst Menü Alanı */
+#Bolum {
+    margin: 0;
+padding: 7px 6px 0;
+background: #59cbc7;
+    line - height: 100 %;
+display: inline - block;
+}
+
+/* Menü Elemanları */
+#Bolum li {
+    margin: 0 5px;
+padding: 0 0 8px;
+float: left;
+position: relative;
+list - style: none;
+}
+
+/* Menü Linkleri */
+#Bolum a {
+    font - weight: bold;
+color: #4cff00;
+    display: block;
+padding: 8px 20px;
+}
+
+/* Üzerine Gelindiğinde */
+#Bolum a:hover {
+    background: #812ac6;
+    color: #0026ff;
+}
+
+/* Aktif Menü veya Hover */
+#Bolum .Aktif a, #Bolum li:hover > a {
+    background: #c37d10;
+    color: #ddde0b;
+    border - top: 2px solid #df631f; /* renk hatalıydı, düzeltildi */
+}
+
+/* Alt Menüdeki Linkler */
+#Bolum ul li a {
+    background: none;
+border: none;
+color: #ff006e;
+    font - weight: normal;
+}
+
+/* Alt Menü Görünümü */
+#Bolum ul {
+    display: none;
+margin: 0;
+padding: 0;
+width: 185px;
+position: absolute;
+top: 35px;
+left: 0;
+background: #ddd;
+    border: 1px solid #b4b4b4;
+}
+
+/* Fareyle Üzerine Gelince Alt Menü Açılsın */
+#Bolum li:hover > ul {
+    display: block;
+}
+
+/* Alt Menü Elemanları */
+#Bolum ul li {
+    float: none;
+margin: 0;
+padding: 0;
+}
+
+/* Alt Menülerin Alt Menüsü (sağa doğru açılır) */
+#Bolum ul ul {
+    left: 180px;
+top: -1px;
+}
+

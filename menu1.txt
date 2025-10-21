@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Örnek 1 - Basit Açılır Menü</title>
+<link rel="stylesheet" href="menu1.css" />
+</head>
+<body>
+<nav id="Bolum">
+  <ul>
+    <li class="Aktif"><a href="#">BİLGİSAYAR</a>
+      <ul class="submenu">
+        <li><a href="#">Bilgisayar</a></li>
+        <li><a href="#">Elektronik</a></li>
+        <li><a href="http://www.google.com.tr" target="_blank">Kontrol</a></li>
+      </ul>
+    </li>
+    <li><a href="#">MAKİNE</a></li>
+    <li><a href="#">METAL</a></li>
+  </ul>
+</nav>
+</body>
+</html>

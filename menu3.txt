@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<title>Örnek 3 - Yan Menü</title>
+<link rel="stylesheet" href="menu3.css" />
+</head>
+<body>
+<aside class="sidebar">
+  <nav>
+    <ul>
+      <li><a href="#">Ana Sayfa</a></li>
+      <li><a href="#">Ürünler</a>
+        <ul>
+          <li><a href="#">Kategori A</a></li>
+          <li><a href="#">Kategori B</a></li>
+        </ul>
+      </li>
+      <li><a href="#">İletişim</a></li>
+    </ul>
+  </nav>
+</aside>
+<main class="content">
+  <h1>İçerik Alanı</h1>
+  <p>Yan menü örneği.</p>
+</main>
+</body>
+</html>

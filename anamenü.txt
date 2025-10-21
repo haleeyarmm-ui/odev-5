@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Açılır Menü Örneği</title>
+    <link rel="stylesheet" type="text/css" href="sablon.css">
+</head>
+<body>
+
+<ul id="Bolum">
+    <li class="Aktif"><a href="#">PROGRAMLAMA</a>
+        <ul>
+            <li><a href="#">C</a></li>
+            <li><a href="#">C++</a></li>
+            <li><a href="#">Java</a></li>
+        </ul>
+    </li>
+    <li><a href="#">VERİ YAPILARI</a></li>
+    <li><a href="#">İNGİLİZCE</a></li>
+</ul>
+
+</body>
+</html>

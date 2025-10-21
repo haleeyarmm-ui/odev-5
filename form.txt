@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<title>Web Form Örneği</title>
+<style>
+  body { font-family: Arial, sans-serif; padding:30px; background:#f4f4f4; }
+  form { background:#fff; padding:20px; border-radius:6px; max-width:600px; }
+  .row { margin-bottom:12px; }
+  label { display:block; margin-bottom:6px; font-weight:bold; }
+  input[type="text"], input[type="email"], select, textarea { width:100%; padding:8px; border:1px solid #ccc; border-radius:4px; }
+  .inline { display:inline-block; margin-right:10px; }
+  button { padding:10px 14px; border:none; border-radius:4px; cursor:pointer; }
+  .error { color:#b00000; font-size:0.9em; }
+</style>
+</head>
+<body>
+<h2>İletişim Formu</h2>
+<form id="contactForm" novalidate>
+  <div class="row">
+    <label for="isim">İsim *</label>
+    <input id="isim" name="isim" type="text" required minlength="2" />
+    <div class="error" id="isimErr"></div>
+  </div>
+
+  <div class="row">
+    <label for="email">Email *</label>
+    <input id="email" name="email" type="email" required />
+    <div class="error" id="emailErr"></div>
+  </div>
+
+  <div class="row">
+    <label>Hizmet Türü</label>
+    <select name="service">
+      <option>Genel Bilgi</option>
+      <option>Teknik Destek</option>
+      <option>Satış</option>
+    </select>
+  </div>
+
+  <div class="row">
+    <label>Cinsiyet</label>
+    <label class="inline"><input type="radio" name="cins" value="E" /> Erkek</label>
+    <label class="inline"><input type="radio" name="cins" value="K" /> Kadın</label>
+  </div>
+
+  <div class="row">
+    <label><input type="checkbox" id="kvkk" required /> KVKK'ya onay veriyorum *</label>
+    <div class="error" id="kvkkErr"></div>
+  </div>
+
+  <div class="row">
+    <label for="mesaj">Mesaj</label>
+    <textarea id="mesaj" name="mesaj" rows="5"></textarea>
+  </div>
+
+  <div class="row">
+    <button type="submit">Gönder</button>
+  </div>
+</form>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  // Basit doğrulama
+  let valid = true;
+  const isim = document.getElementById('isim');
+  const email = document.getElementById('email');
+  const kvkk = document.getElementById('kvkk');
+
+  document.getElementById('isimErr').textContent = '';
+  document.getElementById('emailErr').textContent = '';
+  document.getElementById('kvkkErr').textContent = '';
+
+  if (isim.value.trim().length < 2) {
+    document.getElementById('isimErr').textContent = 'Lütfen isminizi en az 2 karakter girin.';
+    valid = false;
+  }
+  if (!email.checkValidity()) {
+    document.getElementById('emailErr').textContent = 'Geçerli bir email girin.';
+    valid = false;
+  }
+  if (!kvkk.checked) {
+    document.getElementById('kvkkErr').textContent = 'KVKK onayı gerekli.';
+    valid = false;
+  }
+  if (valid) {
+    // Normalde burada veriyi sunucuya gönderirsiniz (fetch/XHR). Örnek olarak alert ile gösteriyoruz.
+    alert('Form başarıyla gönderildi. (Örnek kullanım)');
+    this.reset();
+  }
+});
+</script>
+</body>
+</html>

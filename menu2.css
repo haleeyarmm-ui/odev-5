@@ -1,0 +1,66 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    padding: 60px;
+}
+
+.hmenu, .hmenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+    .hmenu > li {
+        display: inline-block;
+        position: relative;
+        margin-right: 12px;
+    }
+
+    .hmenu a {
+        display: block;
+        padding: 10px 16px;
+        text-decoration: none;
+        color: #333;
+        background: #fff;
+        border-radius: 4px;
+    }
+
+    .hmenu li:hover > a {
+        background: #ddd;
+    }
+
+    .hmenu .sub {
+        display: none;
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: #fff;
+        border: 1px solid #ccc;
+        min-width: 160px;
+        z-index: 10;
+    }
+
+        .hmenu .sub li {
+            display: block;
+        }
+
+    .hmenu li:hover > .sub {
+        display: block;
+    }
+
+    .hmenu .sub .subsub {
+        display: none;
+        position: absolute;
+        left: 100%;
+        top: 0;
+        border: 1px solid #ccc;
+    }
+
+    .hmenu .sub li:hover > .subsub {
+        display: block;
+    }
+
+    .hmenu .sub a {
+        padding: 8px 12px;
+        color: #333;
+    }
